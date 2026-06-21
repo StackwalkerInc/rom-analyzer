@@ -4737,6 +4737,14 @@
       "timestamp": ""
     },
     {
+      "name": "idle_update_all_compensations",
+      "entry_point": "0x1f50c",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
+    },
+    {
       "name": "update_target_idle_rpm",
       "entry_point": "0x1f5f8",
       "confidence": "high",
@@ -6134,6 +6142,14 @@
       "entry_point": "0x39060",
       "confidence": "medium",
       "source": "xref:33520003",
+      "session": "",
+      "timestamp": ""
+    },
+    {
+      "name": "sio2_process_tx_queue",
+      "entry_point": "0x39088",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },

@@ -7,6 +7,8 @@ remain importable from here.
 from rom_analyzer.ghidra.session import (  # noqa: F401
     GhidraSession,
     HeadlessRun,
+    _import_program,
+    _overlay_from_annotations,
     apply_data_types,
     apply_labels,
     apply_mut_table_in_ghidra,

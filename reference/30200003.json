@@ -21194,10 +21194,10 @@
       "return_type": "void"
     },
     {
-      "name": "disabled_call8e7e4",
+      "name": "at_calc_torque_params",
       "entry_point": "0x8e7e4",
       "confidence": "high",
-      "source": "colt_s",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"
@@ -21702,6 +21702,14 @@
       "session": "",
       "timestamp": "",
       "return_type": "void"
+    },
+    {
+      "name": "at_shift_torque_reduction_calc",
+      "entry_point": "0x9bf28",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
     },
     {
       "name": "update_fp924_f16_call9c640",
@@ -22644,6 +22652,14 @@
       "session": "",
       "timestamp": "",
       "return_type": "void"
+    },
+    {
+      "name": "calc_powerplant_ground_force",
+      "entry_point": "0xa4b48",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
     },
     {
       "name": "update_drive_force",

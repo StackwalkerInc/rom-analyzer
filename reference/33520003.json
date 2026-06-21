@@ -22023,12 +22023,12 @@
       "timestamp": ""
     },
     {
-      "name": "fp12916_u16",
+      "name": "sio1_baud_rate_flags",
       "address": "0x804d8c",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -55912,10 +55912,10 @@
       "return_type": "void"
     },
     {
-      "name": "mode_disabled_call5a500",
+      "name": "evap_leak_monitor_update",
       "entry_point": "0x5a500",
       "confidence": "high",
-      "source": "z27ag_s",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"

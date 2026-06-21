@@ -3753,12 +3753,12 @@
       "timestamp": ""
     },
     {
-      "name": "fp12910_f16",
+      "name": "alt_inputs_flags",
       "address": "0x804d92",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },

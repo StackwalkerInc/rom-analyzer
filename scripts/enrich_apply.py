@@ -88,6 +88,15 @@ def main():
         json_paths = {e.id: e.json_path for e in registry}
         project = pyghidra.open_project(args.project_dir, args.project_name, create=False)
 
+        # Build (rom, address) → prog_name from batch for lookups missing it
+        batch_path = args.state_dir / "batch.json"
+        prog_name_map: dict[tuple[str, str], str] = {}
+        if batch_path.exists():
+            for entry in json.loads(batch_path.read_text()):
+                pn = entry.get("prog_name", "")
+                if pn:
+                    prog_name_map[(entry["rom"], entry["address"])] = pn
+
         with project:
             if fn_high:
                 by_rom: dict[str, list[dict]] = {}
@@ -141,7 +150,10 @@ def main():
                     by_rom_v.setdefault(r["rom"], []).append(r)
 
                 for rom_id, rom_results in by_rom_v.items():
-                    prog_name = rom_results[0].get("prog_name", "")
+                    r0 = rom_results[0]
+                    prog_name = r0.get("prog_name") or prog_name_map.get(
+                        (r0["rom"], r0["address"]), ""
+                    )
                     symbols = [
                         PropagatedSymbol(
                             name=r["proposed_name"],
