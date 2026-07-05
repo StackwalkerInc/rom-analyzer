@@ -3894,12 +3894,12 @@
       "timestamp": ""
     },
     {
-      "name": "fp2208_f16",
+      "name": "at_selector_status_flags",
       "address": "0x807760",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -11125,6 +11125,14 @@
       "return_type": "void"
     },
     {
+      "name": "mivec_torque_correction_calc",
+      "entry_point": "0x202f4",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
+    },
+    {
       "name": "reset_call20a90",
       "entry_point": "0x20530",
       "confidence": "medium",
@@ -12328,10 +12336,10 @@
       "return_type": "void"
     },
     {
-      "name": "ipw_update_call254bc",
+      "name": "ipw_update_duty",
       "entry_point": "0x253c0",
-      "confidence": "medium",
-      "source": "xref:33520003",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"
@@ -12727,10 +12735,10 @@
       "return_type": "uint16_t"
     },
     {
-      "name": "warmup_and_smth_spark_correction_call26d20",
+      "name": "spark_warmup_idle_correction",
       "entry_point": "0x26c6c",
-      "confidence": "medium",
-      "source": "xref:33520003",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "uint16_t",
@@ -13309,10 +13317,10 @@
       "return_type": "void"
     },
     {
-      "name": "call299c0",
+      "name": "idle_control_mode_dispatch",
       "entry_point": "0x29ea0",
-      "confidence": "medium",
-      "source": "xref:33520003",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"
@@ -13656,6 +13664,14 @@
       "session": "",
       "timestamp": "",
       "return_type": "void"
+    },
+    {
+      "name": "cvt_calc_torque_derived_ttp",
+      "entry_point": "0x2c060",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
     },
     {
       "name": "update_warmup_progression_regression_extra",
@@ -15109,10 +15125,10 @@
       "return_type": "void"
     },
     {
-      "name": "call2cf90",
+      "name": "init_tps_accel_state",
       "entry_point": "0x35d00",
-      "confidence": "medium",
-      "source": "xref:47110032",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -15124,6 +15140,14 @@
       "session": "",
       "timestamp": "",
       "return_type": "void"
+    },
+    {
+      "name": "eta_pack_engine_state",
+      "entry_point": "0x397bc",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
     },
     {
       "name": "check_ttps_guarded",
@@ -15196,6 +15220,14 @@
     {
       "name": "cvt_calc_torque_losses",
       "entry_point": "0x39da4",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
+    },
+    {
+      "name": "cvt_torque_loss_target_slew",
+      "entry_point": "0x3a1c0",
       "confidence": "high",
       "source": "llm:agent",
       "session": "",
@@ -15826,10 +15858,10 @@
       "return_type": "void"
     },
     {
-      "name": "knock_call455ac",
+      "name": "knock_threshold_calc_init",
       "entry_point": "0x45554",
-      "confidence": "medium",
-      "source": "xref:33520003",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"
@@ -19230,10 +19262,10 @@
       ]
     },
     {
-      "name": "call5e320",
+      "name": "dtc_process_error_delta",
       "entry_point": "0x5e088",
       "confidence": "high",
-      "source": "colt_s",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void",
@@ -21338,19 +21370,19 @@
       "return_type": "void"
     },
     {
-      "name": "indirect_call91924",
+      "name": "damper_clutch_solenoid_duty_control",
       "entry_point": "0x91924",
       "confidence": "high",
-      "source": "colt_s",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"
     },
     {
-      "name": "indirect_call91be0",
+      "name": "cvt_damper_clutch_duty_update",
       "entry_point": "0x91be0",
       "confidence": "high",
-      "source": "colt_s",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"
@@ -21363,6 +21395,14 @@
       "session": "",
       "timestamp": "",
       "return_type": "void"
+    },
+    {
+      "name": "tc_lock_update_conditions",
+      "entry_point": "0x91d3c",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
     },
     {
       "name": "tc_lock_calc_targets",
@@ -21624,6 +21664,14 @@
       "return_type": "void"
     },
     {
+      "name": "cvt_shift_solenoid_duty_calc",
+      "entry_point": "0x97b04",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
+    },
+    {
       "name": "call98734",
       "entry_point": "0x98734",
       "confidence": "high",
@@ -21693,6 +21741,14 @@
       "session": "",
       "timestamp": "",
       "return_type": "void"
+    },
+    {
+      "name": "at_calc_target_line_pressure",
+      "entry_point": "0x9b5c8",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
     },
     {
       "name": "update_base_lp_solenoid_duty",
@@ -22656,6 +22712,14 @@
     {
       "name": "calc_powerplant_ground_force",
       "entry_point": "0xa4b48",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
+    },
+    {
+      "name": "cvt_update_drive_force_ratio",
+      "entry_point": "0xa4e5c",
       "confidence": "high",
       "source": "llm:agent",
       "session": "",

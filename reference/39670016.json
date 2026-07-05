@@ -3763,12 +3763,12 @@
       "timestamp": ""
     },
     {
-      "name": "fp12908_f16",
+      "name": "discrete_inputs_flags",
       "address": "0x804d94",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -13039,10 +13039,10 @@
       "return_type": "void"
     },
     {
-      "name": "ipw_update_call254bc",
+      "name": "ipw_injector_duty_update",
       "entry_point": "0x25e48",
-      "confidence": "medium",
-      "source": "xref:33520003",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"
@@ -13439,10 +13439,10 @@
       "return_type": "uint16_t"
     },
     {
-      "name": "warmup_and_smth_spark_correction_call26d20",
+      "name": "spark_warmup_correction_calc",
       "entry_point": "0x276b0",
-      "confidence": "medium",
-      "source": "xref:33520003",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "uint16_t",
@@ -14058,10 +14058,10 @@
       "return_type": "void"
     },
     {
-      "name": "call299c0",
+      "name": "idle_control_dispatch",
       "entry_point": "0x2a350",
-      "confidence": "medium",
-      "source": "xref:33520003",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"
@@ -16037,10 +16037,10 @@
       "return_type": "void"
     },
     {
-      "name": "reset_call352a0",
+      "name": "tps_accel_state_init",
       "entry_point": "0x35f40",
       "confidence": "high",
-      "source": "colt_flash",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"
@@ -16805,10 +16805,10 @@
       "timestamp": ""
     },
     {
-      "name": "knock_call455ac",
+      "name": "knock_timing_table_index_calc",
       "entry_point": "0x45518",
-      "confidence": "medium",
-      "source": "xref:33520003",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"

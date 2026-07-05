@@ -9784,11 +9784,31 @@
       "timestamp": ""
     },
     {
+      "name": "decays_x1_canrx1_etacs_short",
+      "address": "0x8049b2",
+      "category": "ram_global",
+      "data_type": "uint16_t",
+      "confidence": "high",
+      "source": "rcusstackwalker",
+      "session": "",
+      "timestamp": ""
+    },
+    {
       "name": "fp13894_u16a",
       "address": "0x8049ba",
       "category": "ram_global",
       "confidence": "high",
       "source": "colt_map",
+      "session": "",
+      "timestamp": ""
+    },
+    {
+      "name": "decays_x1_canrx1_etacs_long",
+      "address": "0x8049c6",
+      "category": "ram_global",
+      "data_type": "uint16_t",
+      "confidence": "high",
+      "source": "rcusstackwalker",
       "session": "",
       "timestamp": ""
     },
@@ -10324,12 +10344,12 @@
       "timestamp": ""
     },
     {
-      "name": "fp13210_u16",
+      "name": "coolant_temp_slew",
       "address": "0x804c66",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -11932,14 +11952,14 @@
       "timestamp": ""
     },
     {
-      "name": "fp12386_u16",
+      "name": "coil_dwell",
       "address": "0x804f9e",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "rcusstackwalker",
       "session": "",
-      "timestamp": ""
+      "timestamp": "2026-07-05T23:23"
     },
     {
       "name": "fp12384_u16",
@@ -19144,10 +19164,10 @@
       "timestamp": ""
     },
     {
-      "name": "call4884",
+      "name": "eeprom_task_dispatch",
       "entry_point": "0x4884",
       "confidence": "high",
-      "source": "colt_flash",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -22578,6 +22598,14 @@
       "return_type": "uint8_t"
     },
     {
+      "name": "sys_ram_init_and_subsystem_reset",
+      "entry_point": "0x103f8",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
+    },
+    {
       "name": "guard_checks_104a0",
       "entry_point": "0x104a0",
       "confidence": "high",
@@ -22921,10 +22949,10 @@
       "timestamp": ""
     },
     {
-      "name": "call12750",
+      "name": "update_engine_load_calc",
       "entry_point": "0x12750",
       "confidence": "high",
-      "source": "colt_flash",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -23104,10 +23132,10 @@
       "timestamp": ""
     },
     {
-      "name": "call13b88",
+      "name": "asc_calc_torque_cut_and_retard",
       "entry_point": "0x13b88",
       "confidence": "high",
-      "source": "colt_flash",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -23360,10 +23388,10 @@
       ]
     },
     {
-      "name": "math_call_147a8",
+      "name": "can_update_dash_coolant_temp",
       "entry_point": "0x147a8",
       "confidence": "high",
-      "source": "colt_flash",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -25433,10 +25461,10 @@
       "timestamp": ""
     },
     {
-      "name": "update_fp12162",
+      "name": "idle_comp_target_calc",
       "entry_point": "0x1cff8",
       "confidence": "high",
-      "source": "colt_flash",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "uint16_t"
@@ -26987,12 +27015,12 @@
       ]
     },
     {
-      "name": "return_fp12386",
+      "name": "get_coil_dwell",
       "entry_point": "0x24f64",
       "confidence": "high",
-      "source": "colt_flash",
+      "source": "rcusstackwalker",
       "session": "",
-      "timestamp": "",
+      "timestamp": "2026-07-05",
       "return_type": "uint16_t"
     },
     {
@@ -28669,6 +28697,14 @@
       "timestamp": ""
     },
     {
+      "name": "obd_populate_freeze_frame",
+      "entry_point": "0x3bb8c",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
+    },
+    {
       "name": "reset_call_3bc68",
       "entry_point": "0x3bc68",
       "confidence": "high",
@@ -29179,10 +29215,10 @@
       "timestamp": ""
     },
     {
-      "name": "call41ab0",
+      "name": "throttle_dispatch_pending_tasks",
       "entry_point": "0x41ab0",
       "confidence": "high",
-      "source": "colt_flash",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -29647,6 +29683,14 @@
       "entry_point": "0x44b40",
       "confidence": "medium",
       "source": "xref:33520003",
+      "session": "",
+      "timestamp": ""
+    },
+    {
+      "name": "update_target_throttle_current_pid",
+      "entry_point": "0x44c98",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },

@@ -3843,6 +3843,22 @@
       "timestamp": ""
     },
     {
+      "name": "solenoid_set_tou0_pwm_output",
+      "entry_point": "0x1093c",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
+    },
+    {
+      "name": "tou2_ch6_set_duty",
+      "entry_point": "0x10edc",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
+    },
+    {
       "name": "sio_with_dma_init",
       "entry_point": "0x11058",
       "confidence": "medium",
@@ -4236,6 +4252,14 @@
       "timestamp": ""
     },
     {
+      "name": "ecu_cold_init",
+      "entry_point": "0x14184",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
+    },
+    {
       "name": "is_reset_corrections_trims_etc_needed_subcondition",
       "entry_point": "0x14210",
       "confidence": "medium",
@@ -4276,10 +4300,10 @@
       "timestamp": ""
     },
     {
-      "name": "reset_call1bf28",
+      "name": "engine_reset_init",
       "entry_point": "0x14380",
-      "confidence": "medium",
-      "source": "xref:39670016",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -4454,10 +4478,10 @@
       "timestamp": ""
     },
     {
-      "name": "call11be0",
+      "name": "update_warmup_fuel_correction",
       "entry_point": "0x1561c",
-      "confidence": "medium",
-      "source": "xref:47110032",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -7111,10 +7135,10 @@
       "timestamp": ""
     },
     {
-      "name": "call5df8c",
+      "name": "obd_update_dtc_snapshot_and_monitors",
       "entry_point": "0x3248c",
-      "confidence": "medium",
-      "source": "xref:33520003",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -7248,6 +7272,14 @@
       "entry_point": "0x34378",
       "confidence": "medium",
       "source": "xref:33520003",
+      "session": "",
+      "timestamp": ""
+    },
+    {
+      "name": "calc_obd_engine_load",
+      "entry_point": "0x343b8",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -8145,6 +8177,14 @@
       "entry_point": "0x51a5c",
       "confidence": "medium",
       "source": "xref:47110032",
+      "session": "",
+      "timestamp": ""
+    },
+    {
+      "name": "run_ttc_pid_pipeline",
+      "entry_point": "0x51bb0",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },

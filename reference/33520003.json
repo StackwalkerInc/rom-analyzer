@@ -19678,22 +19678,22 @@
       "timestamp": ""
     },
     {
-      "name": "fp13648_u16",
+      "name": "ignitionless_cam_rotation_ref",
       "address": "0x804ab0",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
     {
-      "name": "fp13646_u16",
+      "name": "decays_x1.ignition_long_decay",
       "address": "0x804ab2",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -23534,12 +23534,12 @@
       "timestamp": ""
     },
     {
-      "name": "fp12498_f16",
+      "name": "maf_compensation_flags",
       "address": "0x804f2e",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -24552,11 +24552,11 @@
       "timestamp": ""
     },
     {
-      "name": "fp12216_u16",
+      "name": "ipw_addition_warmup_correction",
       "address": "0x805048",
       "category": "ram_global",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -24691,11 +24691,11 @@
       "timestamp": ""
     },
     {
-      "name": "fp12174_u16",
+      "name": "ipw_addition_coolant_correction",
       "address": "0x805072",
       "category": "ram_global",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -25379,11 +25379,11 @@
       "timestamp": ""
     },
     {
-      "name": "fp12022_u16",
+      "name": "nop_ignition_compensation",
       "address": "0x80510a",
       "category": "ram_global",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -25575,11 +25575,11 @@
       "timestamp": ""
     },
     {
-      "name": "diag_spark_advance_itermediate_fp11970_u16",
+      "name": "diag_spark_advance_intermediate",
       "address": "0x80513e",
       "category": "ram_global",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -29253,12 +29253,12 @@
       "timestamp": ""
     },
     {
-      "name": "const_fp10672_f16",
+      "name": "dtc_status_flags",
       "address": "0x805650",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -29293,21 +29293,21 @@
       "timestamp": ""
     },
     {
-      "name": "fp10662_f16",
+      "name": "dtc_active_faults_combined",
       "address": "0x80565a",
       "category": "ram_global",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
     {
-      "name": "fp10660_u16",
+      "name": "catalyst_mass_flow_integrator",
       "address": "0x80565c",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -30825,22 +30825,22 @@
       "timestamp": ""
     },
     {
-      "name": "fp9902_f16",
+      "name": "mivec_measured_angle_flags",
       "address": "0x805952",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
     {
-      "name": "fp9902_f16_bank2",
+      "name": "mivec_measured_angle_flags_bank2",
       "address": "0x805954",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -35875,22 +35875,22 @@
       "timestamp": ""
     },
     {
-      "name": "fp7442_u16",
+      "name": "tps_airflow_expected_load_main_smoothed",
       "address": "0x8062ee",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
     {
-      "name": "fp7440_u16",
+      "name": "tps_sub_airflow_expected_load_adjusted",
       "address": "0x8062f0",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -35985,12 +35985,12 @@
       "timestamp": ""
     },
     {
-      "name": "fp7420_f16",
+      "name": "tps_airflow_correction_flags",
       "address": "0x806304",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -36115,12 +36115,12 @@
       "timestamp": ""
     },
     {
-      "name": "fp7378_f16",
+      "name": "critical_error_check_flags_copy",
       "address": "0x80632e",
       "category": "ram_global",
       "data_type": "uint16_t",
       "confidence": "high",
-      "source": "colt_map",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -48327,10 +48327,10 @@
       "return_type": "void"
     },
     {
-      "name": "ipw_update_call254bc",
+      "name": "ipw_cranking_update",
       "entry_point": "0x254bc",
       "confidence": "high",
-      "source": "z27ag_s",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"
@@ -48737,10 +48737,10 @@
       "return_type": "uint16_t"
     },
     {
-      "name": "warmup_and_smth_spark_correction_call26d20",
+      "name": "calc_warmup_spark_advance_corrected",
       "entry_point": "0x26d20",
       "confidence": "high",
-      "source": "z27ag_s",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "uint16_t",
@@ -49373,10 +49373,10 @@
       "return_type": "void"
     },
     {
-      "name": "call299c0",
+      "name": "idle_control_mode_dispatch",
       "entry_point": "0x299c0",
       "confidence": "high",
-      "source": "z27ag_s",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"
@@ -49783,10 +49783,10 @@
       ]
     },
     {
-      "name": "update_torque_base_throttle_position_call2c334",
+      "name": "update_target_throttle_position_stage2",
       "entry_point": "0x2c334",
       "confidence": "high",
-      "source": "colt_flash",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"
@@ -51618,10 +51618,10 @@
       "return_type": "void"
     },
     {
-      "name": "reset_call352a0",
+      "name": "init_tps_apps_state",
       "entry_point": "0x352a0",
       "confidence": "high",
-      "source": "z27ag_s",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"
@@ -52464,10 +52464,10 @@
       "return_type": "void"
     },
     {
-      "name": "knock_call455ac",
+      "name": "knock_window_calc",
       "entry_point": "0x455ac",
       "confidence": "high",
-      "source": "z27ag_s",
+      "source": "llm:agent",
       "session": "",
       "timestamp": "",
       "return_type": "void"

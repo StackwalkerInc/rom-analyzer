@@ -3403,6 +3403,14 @@
       "timestamp": ""
     },
     {
+      "name": "ecu_init_all_subsystems",
+      "entry_point": "0x14be0",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
+    },
+    {
       "name": "is_reset_corrections_trims_etc_needed_subcondition",
       "entry_point": "0x14c6c",
       "confidence": "medium",
@@ -3768,6 +3776,14 @@
       "entry_point": "0x17790",
       "confidence": "medium",
       "source": "xref:c7280010",
+      "session": "",
+      "timestamp": ""
+    },
+    {
+      "name": "update_engine_control_state",
+      "entry_point": "0x17800",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -5035,6 +5051,14 @@
       "timestamp": ""
     },
     {
+      "name": "update_aux_emissions_controls",
+      "entry_point": "0x22cbc",
+      "confidence": "high",
+      "source": "llm:agent",
+      "session": "",
+      "timestamp": ""
+    },
+    {
       "name": "probably_is_throttle_power_relay_enabled",
       "entry_point": "0x22d70",
       "confidence": "medium",
@@ -5063,6 +5087,14 @@
       "entry_point": "0x230a4",
       "confidence": "medium",
       "source": "xref:33520003",
+      "session": "",
+      "timestamp": ""
+    },
+    {
+      "name": "egr_update_duty_and_spark_rate",
+      "entry_point": "0x230d0",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -5780,6 +5812,14 @@
       "entry_point": "0x2fd90",
       "confidence": "medium",
       "source": "xref:47110032",
+      "session": "",
+      "timestamp": ""
+    },
+    {
+      "name": "catalyst_eval_bank_sample",
+      "entry_point": "0x30138",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },
@@ -7270,6 +7310,14 @@
       "entry_point": "0x50b3c",
       "confidence": "medium",
       "source": "xref:47110032",
+      "session": "",
+      "timestamp": ""
+    },
+    {
+      "name": "update_target_throttle_current",
+      "entry_point": "0x50c90",
+      "confidence": "high",
+      "source": "llm:agent",
       "session": "",
       "timestamp": ""
     },

@@ -104,7 +104,10 @@ def main():
                     by_rom.setdefault(r["rom"], []).append(r)
 
                 for rom_id, rom_results in by_rom.items():
-                    prog_name = rom_results[0]["prog_name"]
+                    r0 = rom_results[0]
+                    prog_name = prog_name_map.get(
+                        (r0["rom"], r0["address"]), r0.get("prog_name", "")
+                    )
                     symbols = [
                         PropagatedSymbol(
                             name=r["proposed_name"],
@@ -151,8 +154,8 @@ def main():
 
                 for rom_id, rom_results in by_rom_v.items():
                     r0 = rom_results[0]
-                    prog_name = r0.get("prog_name") or prog_name_map.get(
-                        (r0["rom"], r0["address"]), ""
+                    prog_name = prog_name_map.get(
+                        (r0["rom"], r0["address"]), r0.get("prog_name", "")
                     )
                     symbols = [
                         PropagatedSymbol(
