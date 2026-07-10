@@ -456,7 +456,7 @@ def apply_data_types(
             for d in data_defs:
                 dt = _resolve_datatype(d.datatype)
                 if dt is None:
-                    print(f"   warning: unrecognised datatype '{d.datatype}' at {d.address:#x} — skipped")
+                    print(f"   warning: unrecognised datatype '{d.datatype}' at {d.address:#x} - skipped")
                     continue
                 addr = addr_space.getAddress(d.address)
                 if addr is None:

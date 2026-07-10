@@ -152,7 +152,7 @@ def extract_crc_region(instrs: list[Instruction]) -> CrcRegion:
     repeated = [v for v, c in counts.items() if c >= 2]
     if not repeated:
         raise CrcExtractionError(
-            f"No constant value appears ≥2 times (expected end bound in both branches); "
+            f"No constant value appears >=2 times (expected end bound in both branches); "
             f"values found: {[hex(v) for v in sorted(counts)]}"
         )
 
