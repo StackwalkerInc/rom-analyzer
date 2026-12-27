@@ -143,14 +143,14 @@ def post_match_analysis(
                 if n_callers < 5:
                     click.echo(
                         f"   warning: structural set_dtc candidate "
-                        f"{scan_set:#x} has only {n_callers} callers (expected ≥5)"
+                        f"{scan_set:#x} has only {n_callers} callers (expected >=5)"
                     )
             if scan_reset is not None:
                 n_reset_callers = len(fetch_callers_of(project, new_prog_name, scan_reset))
                 if n_reset_callers < 2:
                     click.echo(
                         f"   warning: structural reset_dtc candidate "
-                        f"{scan_reset:#x} has only {n_reset_callers} callers (expected ≥2)"
+                        f"{scan_reset:#x} has only {n_reset_callers} callers (expected >=2)"
                     )
             set_addr = set_addr or scan_set
             reset_addr = reset_addr or scan_reset
